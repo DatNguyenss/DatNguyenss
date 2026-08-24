@@ -1,4 +1,3 @@
-````html
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,8,10,12,14&height=280&section=header&text=NGUYEN%20THE%20DAT&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Information%20Security%20Student%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20Backend%20Developer&descSize=17&descAlignY=56&stroke=58A6FF&strokeWidth=2"/>
 
 <div align="center">
@@ -34,13 +33,13 @@ Hi, I'm **Nguyen The Dat**, an **Information Security student at HCMUS**.
 
 I'm interested in understanding how software, operating systems, networks and backend systems work — and how they can be made more secure.
 
-- 🎓 Information Security student at **HCMUS**
-- 🔐 Interested in **Cybersecurity & System Security**
-- 💻 Building projects with **C/C++, C#, Go and JavaScript**
-- 🐧 Exploring **Linux, Operating Systems and Networking**
-- 🌐 Interested in **Backend Development & APIs**
-- 🧠 Currently improving my knowledge of **Web Security and Penetration Testing**
-- 📍 Ho Chi Minh City, Vietnam
+* 🎓 Information Security student at **HCMUS**
+* 🔐 Interested in **Cybersecurity & System Security**
+* 💻 Building projects with **C/C++, C#, Go and JavaScript**
+* 🐧 Exploring **Linux, Operating Systems and Networking**
+* 🌐 Interested in **Backend Development & APIs**
+* 🧠 Currently improving my knowledge of **Web Security and Penetration Testing**
+* 📍 Ho Chi Minh City, Vietnam
 
 ```bash
 dat@github:~$ whoami
@@ -48,7 +47,7 @@ Information Security Student
 
 dat@github:~$ interests
 Cybersecurity | Backend | Systems | Networking
-````
+```
 
 </td>
 
@@ -157,7 +156,7 @@ Operating-system exercises and low-level system programming based on xv6.
 
 ### ⚙️ Backend Development
 
-Projects involving backend APIs, databases and application architecture.
+Backend projects involving APIs, databases, authentication and application architecture.
 
 **Focus**
 
@@ -167,9 +166,9 @@ Projects involving backend APIs, databases and application architecture.
 
 <td width="50%" valign="top">
 
-### 🛡️ Cybersecurity Lab
+### 🛡️ Cybersecurity Labs
 
-Security-related experiments, coursework and practical exercises.
+Security-focused coursework and practical exercises involving systems, networking and cryptography.
 
 **Focus**
 
@@ -247,6 +246,10 @@ Technical English     ██████░░░░
   <img src="https://img.shields.io/badge/GitHub-DatNguyenss-181717?style=for-the-badge&logo=github">
 </a>
 
+<a href="mailto:datngathuy@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
 </p>
 
 <div align="center">
@@ -257,13 +260,10 @@ Technical English     ██████░░░░
 
 <br>
 
-**Thanks for visiting my profile.**
+**Thanks for visiting my profile!**
 
 </div>
 
 <br>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,8,10,12,14&height=130&section=footer"/>
-
-```
-```
